@@ -1,0 +1,3 @@
+# Kayock Starship Designer v0.1.0
+
+A local, dependency-free fictional spacecraft design studio. Open index.html or serve locally. Sixteen original design families draw on broad science-fiction visual traditions. Choose mission, drive, wings, command section, fictional armament, module, material, colors and scale. Export a PNG or JSON blueprint; import blueprints and save designs in browser storage. Profile and perspective views are stylized 2D transformations, not engineering projections or a true 3D model. Stats are fictional game-style ratings. Run node --test core.test.js.
